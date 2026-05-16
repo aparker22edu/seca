@@ -1,0 +1,28 @@
+[project]
+name = "seca"
+version = "0.1.0"
+description = "Security automation CLI and API tool"
+requires-python = ">=3.11"
+
+dependencies = [
+    "typer",
+    "fastapi",
+    "uvicorn",
+    "structlog",
+    "pydantic",
+    "pydantic-settings",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+]
+
+[project.scripts]
+seca = "seca.cli.main:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
